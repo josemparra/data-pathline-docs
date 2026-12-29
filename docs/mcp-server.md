@@ -13,6 +13,7 @@ Data Pathline expone un servidor oficial **Model Context Protocol (MCP)** sobre 
 | **Versión del protocolo** | `2025-03-26` |
 | **Autenticación** | `X-API-Key: dp_live_...` o `Authorization: Bearer dp_live_...` |
 | **Manifiesto UCP** | `https://data.pathline.es/.well-known/ucp` |
+| **Glama MCP Connector** | [![Data Pathline MCP connector](https://glama.ai/mcp/connectors/es.pathline.data/data-pathline/badges/score.svg)](https://glama.ai/mcp/connectors/es.pathline.data/data-pathline) |
 
 > Las herramientas `buscar_empresas` (con *Data Masking*) y `resumen_territorial` pueden invocarse sin API Key bajo límite de tasa por IP. Para desbloquear fichas o consultar actos BORME e incidencias públicas es obligatorio enviar una API Key válida de plan Pro o Enterprise.
 
