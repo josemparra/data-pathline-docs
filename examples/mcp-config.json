@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "data-pathline": {
+      "url": "https://data.pathline.es/mcp",
+      "headers": {
+        "X-API-Key": "dp_live_tu_clave_aqui"
+      }
+    }
+  }
+}
