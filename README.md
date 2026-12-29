@@ -14,6 +14,7 @@ Documentación pública para integraciones **API REST v1**, **Webhooks HMAC-SHA2
 | **Swagger UI (OpenAPI)** | https://data.pathline.es/api/docs |
 | **Especificación OpenAPI JSON** | https://data.pathline.es/api/openapi.json |
 | **Endpoint MCP (Streamable HTTP)** | https://data.pathline.es/mcp |
+| **Glama MCP Connector** | [![Data Pathline MCP connector](https://glama.ai/mcp/connectors/es.pathline.data/data-pathline/badges/score.svg)](https://glama.ai/mcp/connectors/es.pathline.data/data-pathline) |
 | **Manifiesto Google UCP** | https://data.pathline.es/.well-known/ucp |
 | **Índice para LLMs (`llms.txt`)** | https://data.pathline.es/llms.txt |
 
