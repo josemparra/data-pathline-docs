@@ -135,6 +135,20 @@ Exportación controlada en formato CSV con *Canary Token* anti-filtración.
 
 ---
 
+## 3.1. Checkout Nativo Google UCP (`/api/v1/checkout-sessions`)
+
+Para plataformas agénticas compatibles con **Universal Commerce Protocol (UCP)**, la API expone los endpoints estándar de sesión de checkout protegidos mediante firma HTTP **RFC 9421** y pasarela **Google Pay (`com.google.pay` vía Stripe)**:
+
+- `POST /api/v1/checkout-sessions`
+- `GET /api/v1/checkout-sessions/{session_id}`
+- `PUT /api/v1/checkout-sessions/{session_id}`
+- `POST /api/v1/checkout-sessions/{session_id}/complete`
+- `POST /api/v1/checkout-sessions/{session_id}/cancel`
+
+Ver detalle completo en [ucp-y-llms.md](ucp-y-llms.md).
+
+---
+
 ## 4. Verificación de Webhooks (HMAC-SHA256)
 
 Por seguridad, los webhooks solo aceptan URLs `https://` públicas. Cada evento entregado incluye la cabecera:
